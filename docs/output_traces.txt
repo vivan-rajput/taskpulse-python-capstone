@@ -1,0 +1,313 @@
+##############################################################################
+
+# TASKPULSE — CAPTURED EXECUTION & OUTPUT TRACES (REFERENCE DATE: 2026-12-05)
+
+##############################################################################
+
+=== 1. INTERACTIVE MENU + ALERTS + TASK DETAIL (Options 14 -> 3 -> 0) ===
+
++------------------------------------------------------------------------+
+|  TaskPulse v1.0.0 — Integrated Python Productivity Management System   |
+|  Data File: sample_tasks.json       Tasks: 36   Overdue: 2   Due Soon: 1   |
++------------------------------------------------------------------------+
+
+  [TASK MANAGEMENT]                    [ANALYTICS & VISUALIZATION]
+   1. Add New Task                      9. View Productivity Summary (Pandas)
+   2. View All Tasks (Sorted)          10. Generate All Visual Charts (PNG)
+   3. View Single Task Details         11. Export Markdown Summary Report
+   4. Update Task
+   5. Change Status / Mark Complete    [STORAGE & DIAGNOSTICS]
+   6. Search Tasks                     12. Export Tasks to CSV
+   7. Filter Tasks                     13. Import Tasks from CSV
+   8. Delete Task (or Undo Last)       14. View Overdue & Due-Soon Alerts
+                                       15. Run Built-In Unit Test Suite
+   0. Save & Exit
+
+  Select an option (0-15): 
+  === OVERDUE TASKS ===
+ID       | Title                              | Category   | Priority | Status       | Due Date    | Est/Act h  |  Urg
+---------+------------------------------------+------------+----------+--------------+-------------+------------+-----
+TP-0031  | Revise Discrete Math Graph Theory  | Academics  | High     | Pending      | 2026-12-03! | 3.0/-      |   80
+TP-0032  | Schedule Peer Mock Technical In... | Career     | Medium   | Pending      | 2026-12-04! | 1.5/-      |   70
+---------+------------------------------------+------------+----------+--------------+-------------+------------+-----
+  Showing 2 task(s).  (! indicates overdue active task)
+
+  === DUE TODAY ===
+ID       | Title                              | Category   | Priority | Status       | Due Date    | Est/Act h  |  Urg
+---------+------------------------------------+------------+----------+--------------+-------------+------------+-----
+TP-0033  | Phase 4: Run Edge-Case & Unit T... | Coding     | Urgent   | In Progress  | 2026-12-05  | 2.5/1.5    |   75
+---------+------------------------------------+------------+----------+--------------+-------------+------------+-----
+  Showing 1 task(s).  (! indicates overdue active task)
+
+  === DUE WITHIN 3 DAYS ===
+ID       | Title                              | Category   | Priority | Status       | Due Date    | Est/Act h  |  Urg
+---------+------------------------------------+------------+----------+--------------+-------------+------------+-----
+TP-0034  | Phase 5: Finalize Capstone PDF ... | Academics  | Urgent   | In Progress  | 2026-12-07  | 3.0/1.0    |   65
+---------+------------------------------------+------------+----------+--------------+-------------+------------+-----
+  Showing 1 task(s).  (! indicates overdue active task)
+
++------------------------------------------------------------------------+
+|  TaskPulse v1.0.0 — Integrated Python Productivity Management System   |
+|  Data File: sample_tasks.json       Tasks: 36   Overdue: 2   Due Soon: 1   |
++------------------------------------------------------------------------+
+
+  [TASK MANAGEMENT]                    [ANALYTICS & VISUALIZATION]
+   1. Add New Task                      9. View Productivity Summary (Pandas)
+   2. View All Tasks (Sorted)          10. Generate All Visual Charts (PNG)
+   3. View Single Task Details         11. Export Markdown Summary Report
+   4. Update Task
+   5. Change Status / Mark Complete    [STORAGE & DIAGNOSTICS]
+   6. Search Tasks                     12. Export Tasks to CSV
+   7. Filter Tasks                     13. Import Tasks from CSV
+   8. Delete Task (or Undo Last)       14. View Overdue & Due-Soon Alerts
+                                       15. Run Built-In Unit Test Suite
+   0. Save & Exit
+
+  Select an option (0-15): 
+  Enter Task ID (e.g., TP-0001): 
+======================================================================
+  TASK DETAIL: TP-0033 — Phase 4: Run Edge-Case & Unit Tests
+======================================================================
+  Category        : Coding
+  Priority        : Urgent   (Urgency Score: 75/90)
+  Status          : In Progress   (Overdue: No)
+  Created Date    : 2026-12-03
+  Due Date        : 2026-12-05   (Days left: 0)
+  Completed Date  : —   (Delivery: N/A)
+  Estimated Hours : 2.50 hrs
+  Actual Hours    : 1.50 hrs
+  Tags            : #capstone, #testing, #pytest
+  Description     : Execute valid, invalid, and boundary test suites across all modules.
+  Notes           : 40+ cases planned.
+  Last Updated    : 2026-12-05T16:34:14
+======================================================================
+
++------------------------------------------------------------------------+
+|  TaskPulse v1.0.0 — Integrated Python Productivity Management System   |
+|  Data File: sample_tasks.json       Tasks: 36   Overdue: 2   Due Soon: 1   |
++------------------------------------------------------------------------+
+
+  [TASK MANAGEMENT]                    [ANALYTICS & VISUALIZATION]
+   1. Add New Task                      9. View Productivity Summary (Pandas)
+   2. View All Tasks (Sorted)          10. Generate All Visual Charts (PNG)
+   3. View Single Task Details         11. Export Markdown Summary Report
+   4. Update Task
+   5. Change Status / Mark Complete    [STORAGE & DIAGNOSTICS]
+   6. Search Tasks                     12. Export Tasks to CSV
+   7. Filter Tasks                     13. Import Tasks from CSV
+   8. Delete Task (or Undo Last)       14. View Overdue & Due-Soon Alerts
+                                       15. Run Built-In Unit Test Suite
+   0. Save & Exit
+
+  Select an option (0-15): 
+  [OK] Saved 36 task(s) to '/Users/vivanrajput12/.gemini/antigravity/scratch/taskpulse_capstone/docs/_trace_sandbox/sample_tasks.json'. Goodbye!
+
+=== 2. TASK LIST SORTED BY URGENCY (`python main.py --list`) ===
+ID       | Title                              | Category   | Priority | Status       | Due Date    | Est/Act h  |  Urg
+---------+------------------------------------+------------+----------+--------------+-------------+------------+-----
+TP-0031  | Revise Discrete Math Graph Theory  | Academics  | High     | Pending      | 2026-12-03! | 3.0/-      |   80
+TP-0033  | Phase 4: Run Edge-Case & Unit T... | Coding     | Urgent   | In Progress  | 2026-12-05  | 2.5/1.5    |   75
+TP-0032  | Schedule Peer Mock Technical In... | Career     | Medium   | Pending      | 2026-12-04! | 1.5/-      |   70
+TP-0034  | Phase 5: Finalize Capstone PDF ... | Academics  | Urgent   | In Progress  | 2026-12-07  | 3.0/1.0    |   65
+TP-0035  | Start AML001 Feature Engineerin... | Academics  | High     | Pending      | 2026-12-11  | 4.0/-      |   35
+TP-0036  | Evening Badminton & Recovery St... | Health     | Low      | Pending      | 2026-12-09  | 1.5/-      |   25
+TP-0001  | Review Python Loops and Functions  | Academics  | High     | Completed    | 2026-10-15  | 2.5/2.2    |    -
+TP-0002  | Configure Git and GitHub SSH Keys  | Coding     | Medium   | Completed    | 2026-10-16  | 1.0/1.2    |    -
+TP-0003  | Draft Monthly Student Budget Sheet | Finance    | Medium   | Completed    | 2026-10-18  | 1.5/1.5    |    -
+TP-0004  | Morning 5K Run & Mobility Session  | Health     | Low      | Completed    | 2026-10-18  | 1.0/1.0    |    -
+TP-0005  | Build CLI Expense Splitter Mini... | Coding     | Medium   | Completed    | 2026-10-23  | 3.0/3.5    |    -
+TP-0006  | Complete Linear Algebra Problem... | Academics  | High     | Completed    | 2026-10-24  | 4.0/4.8    |    -
+TP-0008  | Organize Laptop Study Folders      | Personal   | Low      | Completed    | 2026-10-25  | 1.0/1.0    |    -
+TP-0007  | Update LinkedIn Headline & Cour... | Career     | Low      | Completed    | 2026-10-26  | 1.0/0.8    |    -
+TP-0009  | Prepare CSE101 Mid-Term Revisio... | Academics  | Urgent   | Completed    | 2026-10-30  | 4.5/4.0    |    -
+TP-0011  | Attend Campus AI & Data Science... | Career     | Medium   | Completed    | 2026-10-30  | 2.0/2.0    |    -
+TP-0010  | Solve 20 HackerRank Python Chal... | Coding     | High     | Completed    | 2026-11-01  | 5.0/5.5    |    -
+TP-0012  | Annual Eye Checkup Appointment     | Health     | Medium   | Cancelled    | 2026-11-02  | 1.5/-      |    -
+TP-0015  | Pay Exam Fee & Save Digital Rec... | Finance    | Urgent   | Completed    | 2026-11-05  | 0.5/0.5    |    -
+TP-0013  | Submit AML001 Data Cleaning Lab    | Academics  | High     | Completed    | 2026-11-06  | 3.5/3.2    |    -
+TP-0014  | Build Reusable CSV Validator Sc... | Coding     | High     | Completed    | 2026-11-07  | 2.5/3.0    |    -
+TP-0016  | 3-Day Strength & Core Workout Plan | Health     | Medium   | Completed    | 2026-11-08  | 3.0/2.8    |    -
+TP-0017  | Complete Matplotlib Plotting Lab   | Academics  | High     | Completed    | 2026-11-13  | 3.0/2.8    |    -
+TP-0020  | Book Winter Train Tickets Home     | Personal   | High     | Completed    | 2026-11-14  | 0.5/0.8    |    -
+TP-0018  | Design First-Year Technical Resume | Career     | High     | Completed    | 2026-11-15  | 3.0/3.8    |    -
+TP-0019  | Refactor CSE103 Portfolio HTML/CSS | Coding     | Medium   | Completed    | 2026-11-16  | 4.0/4.2    |    -
+TP-0021  | Practice OOP & Dataclasses Work... | Coding     | High     | Completed    | 2026-11-20  | 3.5/3.0    |    -
+TP-0022  | Write CSE101 Unit 4 Quiz Prepar... | Academics  | Urgent   | Completed    | 2026-11-21  | 2.5/2.5    |    -
+TP-0023  | Cancel Unused Cloud Trial Subsc... | Finance    | Medium   | Completed    | 2026-11-22  | 0.5/0.5    |    -
+TP-0024  | Order Ergonomic Desk Lamp          | Personal   | Low      | Cancelled    | 2026-11-25  | 0.5/-      |    -
+TP-0025  | Phase 1: TaskPulse Architecture... | Coding     | Urgent   | Completed    | 2026-11-27  | 3.0/2.8    |    -
+TP-0026  | Review Sleep Hygiene & Hydratio... | Health     | Medium   | Completed    | 2026-11-29  | 1.0/1.0    |    -
+TP-0027  | Submit CSE103 Portfolio Capstone   | Academics  | Urgent   | Completed    | 2026-11-29  | 5.0/6.0    |    -
+TP-0028  | Phase 2: Implement CRUD & JSON ... | Coding     | Urgent   | Completed    | 2026-12-03  | 5.0/5.2    |    -
+TP-0029  | Phase 3: Pandas Productivity An... | Coding     | High     | Completed    | 2026-12-04  | 4.0/3.8    |    -
+TP-0030  | Log November Expense Summary       | Finance    | Medium   | Completed    | 2026-12-05  | 1.5/1.2    |    -
+---------+------------------------------------+------------+----------+--------------+-------------+------------+-----
+  Showing 36 task(s).  (! indicates overdue active task)
+
+=== 3. PANDAS ANALYTICS SUMMARY (`python main.py --analyze`) ===
+============================================================================
+  TaskPulse PRODUCTIVITY ANALYTICS SUMMARY  (Ref Date: 2026-12-05)
+============================================================================
+  Dataset Span          : 2026-10-12 to 2026-12-11
+  Total Tasks           : 36  (Completed: 28, In Progress: 2, Pending: 4, Cancelled: 2)
+  Overdue Active Tasks  : 2
+  Completion Rate       : 82.4%  (excl. cancelled)
+  On-Time Delivery Rate : 89.3%  (25 on time / 3 late)
+  Avg Days Variance     : -0.61 days  (negative = early)
+  Estimated vs Actual   : 90.00h est  |  77.00h logged  (Accuracy: 88.9%)
+  Streaks               : Longest 4 day(s)  |  Current 4 day(s)
+  Peak Weekday          : Thursday (7)
+  Productivity Score    : 79.4 / 100
+
+  --- Category Breakdown ---
+  Category     Tot  Done  Act  Ovd   Comp%   OnTm%   EstH   ActH
+  --------------------------------------------------------------
+  Finance        4     4    0    0  100.0%  100.0%    4.0    3.8
+  Personal       3     2    0    0  100.0%  100.0%    2.0    1.8
+  Coding        10     9    1    0   90.0%  100.0%   33.5   33.8
+  Health         5     3    1    0   75.0%  100.0%    8.0    4.8
+  Career         4     3    1    1   75.0%   66.7%    7.5    6.5
+  Academics     10     7    3    1   70.0%   71.4%   35.0   26.5
+
+  --- Priority Breakdown ---
+  Priority    Tot  Done  Act  Ovd   Comp%  AvgEst
+  ------------------------------------------------
+  Urgent        8     6    2    0   75.0%   3.25h
+  High         12    10    2    1   83.3%   3.21h
+  Medium       11     9    1    1   90.0%   1.86h
+  Low           5     3    1    0   75.0%   1.00h
+
+  --- Automated Insights ---
+  1. Overall productivity score is 79.4/100 (Strong) with a 82.4% completion rate (28 of 34 active-scope tasks completed).
+  2. On-time delivery stands at 89.3% (25 on time, 3 late); tasks finish 0.6 day(s) early on average.
+  3. Top-performing category is 'Finance' (100.0% completed, 4/4), while 'Academics' trails at 70.0%.
+  4. Time estimation accuracy is 88.9%. Completed tasks were underestimated by 2.0 total hour(s) (74.5h actual vs 72.5h estimated).
+  5. Action required: 2 active task(s) are currently overdue (most concentrated in 'Academics'). Prioritize highest urgency scores first.
+  6. Peak completion day is Thursday (7). Longest consecutive completion streak: 4 day(s) (current streak: 4 day(s)).
+============================================================================
+
+=== 4. EXCEPTION HANDLING DEMO (`python main.py --demo-errors`) ===
+============================================================================
+  TASKPULSE — EXCEPTION HANDLING & VALIDATION DEMONSTRATION (PHASE 4)
+============================================================================
+
+  Case 1. Empty Title:
+    Caught ValidationError: title cannot be empty.
+    Recovery Hint: Enter between 3 and 120 characters.
+
+  Case 2. Title Too Short (2 chars < min 3):
+    Caught ValidationError: title must be at least 3 characters long (got 2).
+    Recovery Hint: Enter between 3 and 120 characters.
+
+  Case 3. Invalid Category ('Gaming'):
+    Caught ValidationError: Invalid category 'Gaming'.
+    Recovery Hint: Choose one of: Academics, Coding, Career, Health, Personal, Finance.
+
+  Case 4. Impossible Calendar Date (2026-02-30):
+    Caught ValidationError: Invalid calendar date '2026-02-30' for due_date.
+    Recovery Hint: Verify month (01-12) and valid day for that month/year.
+
+  Case 5. Due Date Before Created Date:
+    Caught ValidationError: due_date (2026-12-05) cannot be earlier than created_date (2026-12-10).
+    Recovery Hint: Choose a due date on or after the creation date.
+
+  Case 6. Negative Estimated Hours (-2.5):
+    Caught ValidationError: estimated_hours must be between 0.25 and 500.0 hours (got -2.5).
+    Recovery Hint: Valid range is 0.25 to 500.0 hours.
+
+  Case 7. Duplicate Task ID (TP-0001):
+    Caught DuplicateTaskError: A task with ID 'TP-0001' already exists.
+    Recovery Hint: Use a unique task ID or let TaskPulse generate one automatically.
+
+  Case 8. Missing Task Lookup (TP-9999):
+    Caught TaskNotFoundError: Task 'TP-9999' was not found.
+    Recovery Hint: Use option 2 (View All Tasks) or option 6 (Search) to check valid IDs.
+
+  Case 9. Corrupted JSON File Detection:
+    Caught StorageError: Corrupted JSON in '/var/folders/72/0ndjv4sn0wd7bp7_y2jfrtsw0000gn/T/tmpdahq20wp/broken.json' at line 1, column 3: Expecting property name enclosed in double quotes
+    Recovery Hint: Restore from the .bak backup file or fix the JSON syntax.
+
+  Case 10. Partial CSV Import (1 valid row + 1 invalid row):
+    Added: 1, Skipped: 0, Errors: 1
+    Logged Error -> Row 3: estimated_hours must be between 0.25 and 500.0 hours (got 9999.0).
+
+  Final intact task count in demo store: 2 (zero crashes, zero data loss).
+============================================================================
+
+=== 5. AUTOMATED UNIT TEST SUITE (`pytest -v`) ===
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- /Users/vivanrajput12/.gemini/antigravity/scratch/taskpulse_capstone/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/vivanrajput12/.gemini/antigravity/scratch/taskpulse_capstone
+collecting ... collected 40 items
+
+tests/test_taskpulse.py::TestValidTaskOperations::test_v01_add_task_auto_id_and_persistence PASSED [  2%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v02_sequential_ids_never_reuse_deleted_id PASSED [  5%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v03_update_task_fields PASSED [  7%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v04_status_transition_complete_and_reopen PASSED [ 10%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v05_delete_and_undo_last_delete PASSED [ 12%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v06_search_across_fields PASSED [ 15%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v07_multi_criteria_filter_and_alerts PASSED [ 17%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v08_sort_by_urgency_and_other_keys PASSED [ 20%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v09_csv_export_and_reimport_roundtrip PASSED [ 22%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v10_backup_recovery_restores_previous_state PASSED [ 25%]
+tests/test_taskpulse.py::TestValidTaskOperations::test_v11_cli_formatters_output_strings PASSED [ 27%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i01_empty_and_whitespace_title_rejected PASSED [ 30%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i02_invalid_category_rejected PASSED [ 32%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i03_invalid_priority_rejected PASSED [ 35%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i04_invalid_status_rejected PASSED [ 37%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i05_bad_date_formats_and_impossible_dates PASSED [ 40%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i06_due_date_before_created_date_rejected PASSED [ 42%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i07_completed_date_before_created_date_rejected PASSED [ 45%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i08_completed_date_set_on_pending_task_rejected PASSED [ 47%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i09_non_numeric_bool_nan_inf_hours_rejected PASSED [ 50%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i10_invalid_task_id_and_missing_task PASSED [ 52%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i11_duplicate_task_id_rejected PASSED [ 55%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i12_failed_update_does_not_mutate_existing_record PASSED [ 57%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i13_unsupported_update_field_rejected PASSED [ 60%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i14_empty_search_and_bad_sort_rejected PASSED [ 62%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i15_invalid_tag_characters_rejected PASSED [ 65%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i16_undo_when_nothing_deleted_raises PASSED [ 67%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i17_corrupted_json_and_bad_schema PASSED [ 70%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i18_missing_csv_and_missing_required_columns PASSED [ 72%]
+tests/test_taskpulse.py::TestInvalidInputsAndExceptions::test_i19_partial_csv_import_isolates_bad_rows PASSED [ 75%]
+tests/test_taskpulse.py::TestBoundaryValues::test_b01_title_min_and_max_length_boundaries PASSED [ 77%]
+tests/test_taskpulse.py::TestBoundaryValues::test_b02_estimated_and_actual_hours_boundaries PASSED [ 80%]
+tests/test_taskpulse.py::TestBoundaryValues::test_b03_leap_year_date_and_year_range_boundaries PASSED [ 82%]
+tests/test_taskpulse.py::TestBoundaryValues::test_b04_same_day_due_is_not_overdue_and_counts_on_time PASSED [ 85%]
+tests/test_taskpulse.py::TestBoundaryValues::test_b05_max_tags_boundary PASSED [ 87%]
+tests/test_taskpulse.py::TestBoundaryValues::test_b06_large_task_id_five_digits PASSED [ 90%]
+tests/test_taskpulse.py::TestBoundaryValues::test_b07_empty_json_file_loads_as_empty_list PASSED [ 92%]
+tests/test_taskpulse.py::TestAnalyticsAndVisualizer::test_a01_empty_dataset_analytics_safe PASSED [ 95%]
+tests/test_taskpulse.py::TestAnalyticsAndVisualizer::test_a02_known_kpis_streaks_and_chart_outputs PASSED [ 97%]
+tests/test_taskpulse.py::TestAnalyticsAndVisualizer::test_a03_all_cancelled_tasks_no_zero_division PASSED [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:64
+  /Users/vivanrajput12/.gemini/antigravity/scratch/taskpulse_capstone/.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+  /Users/vivanrajput12/.gemini/antigravity/scratch/taskpulse_capstone/.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+  /Users/vivanrajput12/.gemini/antigravity/scratch/taskpulse_capstone/.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+.venv/lib/python3.9/site-packages/matplotlib/_mathtext.py:45
+  /Users/vivanrajput12/.gemini/antigravity/scratch/taskpulse_capstone/.venv/lib/python3.9/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 40 passed, 14 warnings in 0.80s ========================
