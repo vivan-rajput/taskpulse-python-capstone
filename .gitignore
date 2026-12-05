@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Runtime backup / temp files
+*.tmp
+*.bak
+*.corrupt.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
